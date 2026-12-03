@@ -9,6 +9,21 @@ permissions:
   contents: write
 
 jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 探针
+        run: |
+          mkdir -p dist
+          echo "ubuntu runner ok $(date -u)" > dist/probe.txt
+          git config user.name "xzs-build"
+          git config user.email "xzs-build@users.noreply.github.com"
+          git add -A dist
+          git commit -m "probe [skip ci]" || true
+          git pull --rebase || true
+          git push || true
+
   build:
     runs-on: macos-15-intel
     steps:
@@ -61,17 +76,18 @@ jobs:
           zip -qry XZS.ipa Payload 2>&1 | tee -a build.log
           ls -lh XZS.ipa 2>&1 | tee -a build.log
 
-      - name: 把日志和 ipa 一起提交回仓库
+      - name: 日志与 ipa 提交回仓库
         if: always()
         run: |
           mkdir -p dist
-          if [ -f build.log ]; then cp build.log dist/build.log; else echo "no build.log produced" > dist/build.log; fi
+          if [ -f build.log ]; then cp build.log dist/build.log; else echo "no build.log" > dist/build.log; fi
           if [ -f XZS.ipa ]; then cp XZS.ipa dist/XZS.ipa; fi
           tail -60 dist/build.log || true
           git config user.name "xzs-build"
           git config user.email "xzs-build@users.noreply.github.com"
           git add -A dist
           git commit -m "ci result $(date +%F-%H%M) [skip ci]" || echo "nothing to commit"
+          git pull --rebase || true
           git push || echo "push failed"
 
       - uses: actions/upload-artifact@v4
