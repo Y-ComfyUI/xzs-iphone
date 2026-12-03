@@ -10,9 +10,15 @@ permissions:
 
 jobs:
   build:
-    runs-on: macos-14
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
+
+      - name: 查看编译环境
+        run: |
+          sw_vers
+          xcodebuild -version
+          uname -m
 
       - name: 生成 App 图标
         run: |
