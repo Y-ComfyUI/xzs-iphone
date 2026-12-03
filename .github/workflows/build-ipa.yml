@@ -1,0 +1,66 @@
+name: build-ipa
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 生成 App 图标
+        run: |
+          python3 -m pip install --quiet --disable-pip-version-check pillow
+          python3 tools/make_icon.py
+
+      - name: 安装 XcodeGen
+        run: brew install xcodegen
+
+      - name: 生成 Xcode 工程
+        run: xcodegen generate
+
+      - name: 检查 Info.plist
+        run: plutil -lint XZS/Info.plist
+
+      - name: 编译（不签名）
+        run: |
+          xcodebuild \
+            -project XZS.xcodeproj \
+            -scheme XZS \
+            -sdk iphoneos \
+            -configuration Release \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+
+      - name: 打包成 ipa
+        run: |
+          rm -rf Payload XZS.ipa
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/XZS.app Payload/
+          zip -qry XZS.ipa Payload
+          ls -lh XZS.ipa
+
+      - name: 把 ipa 放进仓库，方便直接下载
+        run: |
+          mkdir -p dist
+          cp XZS.ipa dist/XZS.ipa
+          git config user.name "xzs-build"
+          git config user.email "xzs-build@users.noreply.github.com"
+          git add dist/XZS.ipa
+          git commit -m "ipa $(date +%Y%m%d-%H%M) [skip ci]"
+          git push
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: XZS-ipa
+          path: XZS.ipa
+          if-no-files-found: error
