@@ -1,39 +1,409 @@
 ProductName:		macOS
-ProductVersion:		26.7.3
-BuildVersion:		25G342
+ProductVersion:		26.7.2
+BuildVersion:		25G332
 arm64
 Xcode 26.6
 Build version 17F113
-error: externally-managed-environment
+icon written: /Users/runner/work/xzs-iphone/xzs-iphone/tools/../XZS/Assets.xcassets/AppIcon.appiconset/icon-1024.png
+[32m==>[0m [1mDownloading bottle manifests[0m
+✔︎ Bottle Manifest xcodegen (2.49.0)
+[32m==>[0m [1mFetching downloads for: [32mxcodegen[39m[0m
+✔︎ Bottle xcodegen (2.49.0)
+[34m==>[0m [1mPouring xcodegen--2.49.0.arm64_tahoe.bottle.tar.gz[0m
+🍺  /opt/homebrew/Cellar/xcodegen/2.49.0: 38 files, 10MB
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/xzs-iphone/xzs-iphone/XZS.xcodeproj
+XZS/Info.plist: OK
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -project XZS.xcodeproj -scheme XZS -sdk iphoneos -configuration Release -derivedDataPath build CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= build
 
-× This environment is externally managed
-╰─> To install Python packages system-wide, try brew install
-    xyz, where xyz is the package you are trying to
-    install.
-    
-    If you wish to install a Python library that isn't in Homebrew,
-    use a virtual environment:
-    
-    python3 -m venv path/to/venv
-    source path/to/venv/bin/activate
-    python3 -m pip install xyz
-    
-    If you wish to install a Python application that isn't in Homebrew,
-    it may be easiest to use 'pipx install xyz', which will manage a
-    virtual environment for you. You can install pipx with
-    
-    brew install pipx
-    
-    You may restore the old behavior of pip by passing
-    the '--break-system-packages' flag to pip, or by adding
-    'break-system-packages = true' to your pip.conf file. The latter
-    will permanently disable this error.
-    
-    If you disable this error, we STRONGLY recommend that you additionally
-    pass the '--user' flag to pip, or set 'user = true' in your pip.conf
-    file. Failure to do this can result in a broken Homebrew installation.
-    
-    Read more about this behavior here: <https://peps.python.org/pep-0668/>
+Build settings from command line:
+    CODE_SIGN_IDENTITY = 
+    CODE_SIGNING_ALLOWED = NO
+    CODE_SIGNING_REQUIRED = NO
+    SDKROOT = iphoneos26.5
 
-note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
-hint: See PEP 668 for the detailed specification.
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS, id:dvtdevice-DVTiPhonePlaceholder-iphoneos:placeholder, name:Any iOS Device }
+{ platform:macOS, arch:arm64, variant:Designed for [iPad,iPhone], id:41a30f56caa083d92b9b2e6a77346a5fd36d836a, name:My Mac }
+{ platform:iOS Simulator, id:dvtdevice-DVTiOSDeviceSimulatorPlaceholder-iphonesimulator:placeholder, name:Any iOS Simulator Device }
+note: Using codesigning identity override: 
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'XZS' in project 'XZS' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/xzs-iphone/xzs-iphone/XZS/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 1a7c5504403d783304aab0451fc81ab5
+Build description path: /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XCBuildData/1a7c5504403d783304aab0451fc81ab5.xcbuilddata
+CreateBuildDirectory /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products
+    cd /Users/runner/work/xzs-iphone/xzs-iphone/XZS.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products
+
+CreateBuildDirectory /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex
+    cd /Users/runner/work/xzs-iphone/xzs-iphone/XZS.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex
+
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk /Users/runner/work/xzs-iphone/xzs-iphone/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+    cd /Users/runner/work/xzs-iphone/xzs-iphone/XZS.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -o /Users/runner/work/xzs-iphone/xzs-iphone/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+
+WriteAuxiliaryFile /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS-54ec97f65f962c7884490be6393d22ae-VFS-iphoneos/all-product-headers.yaml
+    cd /Users/runner/work/xzs-iphone/xzs-iphone/XZS.xcodeproj
+    write-file /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS-54ec97f65f962c7884490be6393d22ae-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos
+    cd /Users/runner/work/xzs-iphone/xzs-iphone/XZS.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos
+
+CreateBuildDirectory /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/xzs-iphone/xzs-iphone/XZS.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/xzs-iphone/xzs-iphone/XZS.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+    cd /Users/runner/work/xzs-iphone/xzs-iphone/XZS.xcodeproj
+    builtin-create-build-directory /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS.hmap (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    write-file /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS.DependencyStaticMetadataFileList (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    write-file /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS.DependencyMetadataFileList (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    write-file /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-project-headers.hmap (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    write-file /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-own-target-headers.hmap (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    write-file /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-generated-files.hmap (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    write-file /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-all-target-headers.hmap (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    write-file /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-all-non-framework-target-headers.hmap (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    write-file /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS_const_extract_protocols.json (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    write-file /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.SwiftFileList (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    write-file /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.SwiftConstValuesFileList (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    write-file /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.LinkFileList (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    write-file /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS-OutputFileMap.json (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    write-file /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS-OutputFileMap.json
+
+MkDir /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    /bin/mkdir -p /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app
+
+MkDir /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_output/unthinned (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    /bin/mkdir -p /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_output/thinned (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    /bin/mkdir -p /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/xzs-iphone/xzs-iphone/XZS/Assets.xcassets (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/xzs-iphone/xzs-iphone/XZS/Assets.xcassets --compile /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_generated_info.plist --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 16.0 --platform iphoneos --bundle-identifier com.huangguo.xzs --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CompileAssetCatalogVariant thinned /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app /Users/runner/work/xzs-iphone/xzs-iphone/XZS/Assets.xcassets (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/xzs-iphone/xzs-iphone/XZS/Assets.xcassets --compile /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --minimum-deployment-target 16.0 --platform iphoneos
+/* com.apple.actool.compilation-results */
+/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver XZS normal arm64 com.apple.xcode.tools.swift.compiler (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name XZS -O -whole-module-optimization @/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos -F /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/xzs-iphone/xzs-iphone/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-generated-files.hmap -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-own-target-headers.hmap -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-project-headers.hmap -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS-Swift.h -working-directory /Users/runner/work/xzs-iphone/xzs-iphone -no-emit-module-separately-wmo
+
+SwiftDriver\ Compilation XZS normal arm64 com.apple.xcode.tools.swift.compiler (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name XZS -O -whole-module-optimization @/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos -F /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/xzs-iphone/xzs-iphone/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-generated-files.hmap -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-own-target-headers.hmap -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-project-headers.hmap -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS-Swift.h -working-directory /Users/runner/work/xzs-iphone/xzs-iphone -no-emit-module-separately-wmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_stdbool-4SHWV0MU58Y83XYBGR5JURL5M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_float-C2XZDW9ETYJ15G2RX7QE534YP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_stdarg-1X6400IORVA4N40FX2U57Y097.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_AvailabilityInternal-2G3YPT4WV4T0674DP4HQQWRPB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/SwiftShims-114HQMFVOTHET016S75XXDCUF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_stddef-9WZHMKOQPDSXLMJ6LQ5TKSAPM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/ptrauth-68QE7AQE6LYN3LR8BE8TZVV3Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/DeveloperToolsSupport-DTULLVZ8ZT7XF2IP2BVI72XN1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/ptrcheck-EYSYCKISR3QUIMUWF7IKESG3L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_SwiftConcurrencyShims-7N4H5ST9Z6TBASLLWCU5O4UU9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_DarwinFoundation1-9L8MND8152N7A5TRO4IEWLZGG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_DarwinFoundation2-5QEBJA5FK9LJU6OO3HBYOAAQJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_limits-3TMPH852750JVUDU5N6KW428R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_stdint-795ML9TYBPEOWWJS7U4HQS2IZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_tgmath-5MB6S3RSYFOS6RLRITJL8IGUV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/sys_types-7WMV0EXUW01D003MRQ2HM5RQC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_intrinsics-9WDMWHZRRYY5ZOGYVUFZ69KCT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_stdatomic-BMDMMSXA3CBWTCAOJW0VOJWSV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_DarwinFoundation3-CUCYDT763YAZJRZYIQ76DNDUR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_inttypes-2II1TMCRYXZ0LMPYUS7V1XS8E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Darwin-88XO0E58LVSRI2J02ZN70184G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/simd-DJJVIQA25EW9IOBG811MY6UNA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/ObjectiveC-9W4ZYAIX9EFJGINUGF2780OUJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/MachO-6TOVQXAV9HCTJO1E8N9GFUASU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/os_object-6GLLQG5BQCL2KQ8ZAQMYGGQK4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/os_workgroup-9QL8IWA3LENZHW938E7CKX0AH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Dispatch-3VP65ZLCMYKAGKX9ECGLVQI4L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Spatial-B2H8O6KAA4UYHON7YI41MAZZK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreFoundation-86VDTI1KQZMP1K9NJ4P48X9R0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/dnssd-63PJWX4PJNS3Q4IQ733J6H1MO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreAudioTypes-9KJX9HWI5687NMNCZ9X88RNUS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CFNetwork-1VFPGPB6CEUSI1XF4SQPUPKQ1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Security-4NH65LKZQ7RRJHAQKLG3DFTC6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreAudio-BCTTW12ROD3AEDP3TK6BYV7IX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/XPC-AT7YMC8LYRLPA2TD3A5WRZATP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreGraphics-3DJIHH9GZIAJ0R8XPLLUD4AS7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Foundation-4XGCNF730DYA8N79KG0ZFL34T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/os-8ITCIXLJIQ5CS5W69WHI53BP5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreText-AFNOYRLHZDY4YRTUDZTU1QMSH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/ImageIO-EESABEW8MNJD6IHUL6O291MV7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/UIUtilities-4M1A5MOXG5364G915JC3IOMQ0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/UserNotifications-4UGVJVSV3HI0DSYDC44W29WDT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreMIDI-7G9R2FRLT66X5292VTXAH7E6V.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/IOSurface-ANIPPDK289W8AD8BAQTJHUBQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/FileProvider-7NJFCWRNEHQLRHS5PIGJEYRWI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreData-B2JVOEG02NYXBOGVNX2JXHJ0T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/MediaAccessibility-73ZDMC9KQXSRY5CSRDBO13DG2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreTransferable-A2P10VMV40JV70D2KFD9QAG2P.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/OSLog-4UZSEXML8YFXTVBIJGKBEAQC0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Symbols-IZIFAHLFBGAB0IU6IYNLMMC8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/AudioToolbox-2MR59MQ5JMZV9V4ZVACP4S3M8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Metal-3540ODO6A8SO7L9FIGJT4TZWH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/OpenGLES-1IO9O3F0NQMXK054GIWFS3SRC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Network-6LFU9UW4FZS9FBUETUOU6IY4D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Accessibility-JP7SP7TKJ49B3P041YQ2D10I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreVideo-9K9AQPC7YF9VR4TF5PPJ67DJ9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/AVRouting-62CBTMR1DSNG1H09C211JM954.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/UniformTypeIdentifiers-615PCA77NR86OY52UVN6WNFFM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreMedia-3LGW49WEBS0H7CVE2SMLNVRW1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/QuartzCore-6URMN10FFKV4SNNY6J3PULPH5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/DataDetection-3W4AN7R0NT4E21989BVOX9JD0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/MediaToolbox-EBNFSXBI9C1XXAYLY6GXYD7OT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/AVFAudio-ZVUV3C2ZFIE6JA03MBV49MWQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/SwiftUICore-7U61JF7V7MSFURKW4YQ1YS5Q.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreImage-2X5IDVTP1Y32N5DWJAXEOM1U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/AVFoundation-EQITEDXF15QCJGR8FQ6HYV54G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/UIKit-CLPS5JBDZFWW2PYZN1PEEVBPK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/AVKit-BKZ4Q9R0VS23AB6559CTIL5CE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/SwiftUI-AYSZ4LZEE4MNNHHX4M9W6D8O6.pcm
+
+SwiftCompile normal arm64 Compiling\ ConsoleView.swift,\ LibraryView.swift,\ Net.swift,\ SettingsView.swift,\ XZSApp.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/xzs-iphone/xzs-iphone/XZS/ConsoleView.swift /Users/runner/work/xzs-iphone/xzs-iphone/XZS/LibraryView.swift /Users/runner/work/xzs-iphone/xzs-iphone/XZS/Net.swift /Users/runner/work/xzs-iphone/xzs-iphone/XZS/SettingsView.swift /Users/runner/work/xzs-iphone/xzs-iphone/XZS/XZSApp.swift /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/DerivedSources/GeneratedAssetSymbols.swift /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DataDetection.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Swift.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/System.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreVideo.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Combine.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/FileProvider.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/ObjectiveC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Observation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DeveloperToolsSupport.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/OSLog.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AVFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreAudio.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUICore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Symbols.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreGraphics.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AVFAudio.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UniformTypeIdentifiers.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/XPC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Accessibility.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/MediaAccessibility.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Dispatch.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/QuartzCore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Foundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation2.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Distributed.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UIKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AVKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Metal.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Network.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation3.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/TipKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation1.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreText.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_AVKit_SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/os.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreData.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AudioToolbox.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Synchronization.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_StringProcessing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreMIDI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Builtin_float.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreImage.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/simd.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreMedia.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Darwin.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreTransferable.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Spatial.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Concurrency.swiftmodule/arm64e-apple-ios.swiftmodule /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_stdint-795ML9TYBPEOWWJS7U4HQS2IZ.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/IOSurface-ANIPPDK289W8AD8BAQTJHUBQ.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/SwiftShims-114HQMFVOTHET016S75XXDCUF.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_stdatomic-BMDMMSXA3CBWTCAOJW0VOJWSV.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreVideo-9K9AQPC7YF9VR4TF5PPJ67DJ9.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/ptrauth-68QE7AQE6LYN3LR8BE8TZVV3Y.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/SwiftUI-AYSZ4LZEE4MNNHHX4M9W6D8O6.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/QuartzCore-6URMN10FFKV4SNNY6J3PULPH5.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/ObjectiveC-9W4ZYAIX9EFJGINUGF2780OUJ.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/os_object-6GLLQG5BQCL2KQ8ZAQMYGGQK4.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/dnssd-63PJWX4PJNS3Q4IQ733J6H1MO.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/SwiftUICore-7U61JF7V7MSFURKW4YQ1YS5Q.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Accessibility-JP7SP7TKJ49B3P041YQ2D10I.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_DarwinFoundation1-9L8MND8152N7A5TRO4IEWLZGG.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Foundation-4XGCNF730DYA8N79KG0ZFL34T.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/AudioToolbox-2MR59MQ5JMZV9V4ZVACP4S3M8.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Security-4NH65LKZQ7RRJHAQKLG3DFTC6.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/UIKit-CLPS5JBDZFWW2PYZN1PEEVBPK.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Symbols-IZIFAHLFBGAB0IU6IYNLMMC8.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/MachO-6TOVQXAV9HCTJO1E8N9GFUASU.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/ImageIO-EESABEW8MNJD6IHUL6O291MV7.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_tgmath-5MB6S3RSYFOS6RLRITJL8IGUV.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_float-C2XZDW9ETYJ15G2RX7QE534YP.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreImage-2X5IDVTP1Y32N5DWJAXEOM1U.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_intrinsics-9WDMWHZRRYY5ZOGYVUFZ69KCT.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/XPC-AT7YMC8LYRLPA2TD3A5WRZATP.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Network-6LFU9UW4FZS9FBUETUOU6IY4D.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/ptrcheck-EYSYCKISR3QUIMUWF7IKESG3L.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/UniformTypeIdentifiers-615PCA77NR86OY52UVN6WNFFM.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreData-B2JVOEG02NYXBOGVNX2JXHJ0T.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/FileProvider-7NJFCWRNEHQLRHS5PIGJEYRWI.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/OpenGLES-1IO9O3F0NQMXK054GIWFS3SRC.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreAudio-BCTTW12ROD3AEDP3TK6BYV7IX.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_limits-3TMPH852750JVUDU5N6KW428R.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_AvailabilityInternal-2G3YPT4WV4T0674DP4HQQWRPB.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/DeveloperToolsSupport-DTULLVZ8ZT7XF2IP2BVI72XN1.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_stddef-9WZHMKOQPDSXLMJ6LQ5TKSAPM.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/sys_types-7WMV0EXUW01D003MRQ2HM5RQC.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/os-8ITCIXLJIQ5CS5W69WHI53BP5.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/UserNotifications-4UGVJVSV3HI0DSYDC44W29WDT.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreTransferable-A2P10VMV40JV70D2KFD9QAG2P.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreMedia-3LGW49WEBS0H7CVE2SMLNVRW1.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreMIDI-7G9R2FRLT66X5292VTXAH7E6V.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/simd-DJJVIQA25EW9IOBG811MY6UNA.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_SwiftConcurrencyShims-7N4H5ST9Z6TBASLLWCU5O4UU9.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/DataDetection-3W4AN7R0NT4E21989BVOX9JD0.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Darwin-88XO0E58LVSRI2J02ZN70184G.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/OSLog-4UZSEXML8YFXTVBIJGKBEAQC0.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/AVRouting-62CBTMR1DSNG1H09C211JM954.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreGraphics-3DJIHH9GZIAJ0R8XPLLUD4AS7.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreText-AFNOYRLHZDY4YRTUDZTU1QMSH.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/MediaToolbox-EBNFSXBI9C1XXAYLY6GXYD7OT.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/os_workgroup-9QL8IWA3LENZHW938E7CKX0AH.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_stdarg-1X6400IORVA4N40FX2U57Y097.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Spatial-B2H8O6KAA4UYHON7YI41MAZZK.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/UIUtilities-4M1A5MOXG5364G915JC3IOMQ0.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CFNetwork-1VFPGPB6CEUSI1XF4SQPUPKQ1.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/AVKit-BKZ4Q9R0VS23AB6559CTIL5CE.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreAudioTypes-9KJX9HWI5687NMNCZ9X88RNUS.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/AVFAudio-ZVUV3C2ZFIE6JA03MBV49MWQ.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_inttypes-2II1TMCRYXZ0LMPYUS7V1XS8E.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/AVFoundation-EQITEDXF15QCJGR8FQ6HYV54G.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_DarwinFoundation2-5QEBJA5FK9LJU6OO3HBYOAAQJ.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Dispatch-3VP65ZLCMYKAGKX9ECGLVQI4L.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/CoreFoundation-86VDTI1KQZMP1K9NJ4P48X9R0.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Metal-3540ODO6A8SO7L9FIGJT4TZWH.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/MediaAccessibility-73ZDMC9KQXSRY5CSRDBO13DG2.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_Builtin_stdbool-4SHWV0MU58Y83XYBGR5JURL5M.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/_DarwinFoundation3-CUCYDT763YAZJRZYIQ76DNDUR.pcm /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS-dependencies-1.json (in target 'XZS' from project 'XZS')
+
+CompileSwift normal arm64 (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling ConsoleView.swift, LibraryView.swift, Net.swift, SettingsView.swift, XZSApp.swift, GeneratedAssetSymbols.swift (in target 'XZS' from project 'XZS')
+
+SwiftDriver\ Compilation\ Requirements XZS normal arm64 com.apple.xcode.tools.swift.compiler (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name XZS -O -whole-module-optimization @/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos -F /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/xzs-iphone/xzs-iphone/build/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/xzs-iphone/xzs-iphone/build/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-generated-files.hmap -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-own-target-headers.hmap -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS-project-headers.hmap -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS-Swift.h -working-directory /Users/runner/work/xzs-iphone/xzs-iphone -no-emit-module-separately-wmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/DerivedSources/XZS-Swift.h /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS-Swift.h (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS-Swift.h -o /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/DerivedSources/XZS-Swift.h
+
+Copy /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.swiftmodule (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.swiftmodule /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.swiftmodule/arm64-apple-ios.swiftmodule
+
+Copy /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.swiftdoc (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.swiftdoc /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.swiftmodule/arm64-apple-ios.swiftdoc
+
+Copy /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.abi.json (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.abi.json /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.swiftmodule/arm64-apple-ios.abi.json
+
+Copy /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.swiftsourceinfo (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.swiftsourceinfo /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
+
+Ld /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/XZS normal (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -Os -L/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos -F/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos -filelist /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.swiftmodule @/Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS-linker-args.resp -o /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/XZS
+
+LinkAssetCatalog /Users/runner/work/xzs-iphone/xzs-iphone/XZS/Assets.xcassets (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    builtin-linkAssetCatalog --thinned /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app --plist-output /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/Assets.car (in target 'XZS' from project 'XZS')
+note: Emplaced /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/AppIcon60x60@2x.png (in target 'XZS' from project 'XZS')
+note: Emplaced /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/AppIcon76x76@2x~ipad.png (in target 'XZS' from project 'XZS')
+
+ProcessInfoPlistFile /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/Info.plist /Users/runner/work/xzs-iphone/xzs-iphone/XZS/Info.plist (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    builtin-infoPlistUtility /Users/runner/work/xzs-iphone/xzs-iphone/XZS/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -additionalcontentfile /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/assetcatalog_generated_info.plist -requiredArchitecture arm64 -o /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/Info.plist
+warning: User supplied UIDeviceFamily key in the Info.plist will be overwritten. Please use the build setting TARGETED_DEVICE_FAMILY and remove UIDeviceFamily from your Info.plist. (in target 'XZS' from project 'XZS')
+
+ExtractAppIntentsMetadata (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.Ih0zlX/Metal.xctoolchain --module-name XZS --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 16.0 --bundle-identifier com.huangguo.xzs --output /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app --target-triple arm64-apple-ios16.0 --binary-file /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/XZS --dependency-file /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS_dependency_info.dat --stringsdata-file /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.SwiftFileList --metadata-file-list /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/Objects-normal/arm64/XZS.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-10 11:23:57.782 appintentsmetadataprocessor[3359:13517] Starting appintentsmetadataprocessor export
+2026-12-10 11:23:57.793 appintentsmetadataprocessor[3359:13517] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/XZS --scan-folder /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/Frameworks --scan-folder /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/PlugIns --scan-folder /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/SystemExtensions --scan-folder /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/Extensions --platform iphoneos --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.Ih0zlX/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+GenerateDSYMFile /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app.dSYM /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/XZS (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/XZS -o /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app.dSYM
+
+AppIntentsSSUTraining (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/Info.plist --temp-dir-path /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/ssu --bundle-id com.huangguo.xzs --product-path /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app --extracted-metadata-path /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/Metadata.appintents --metadata-file-list /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Intermediates.noindex/XZS.build/Release-iphoneos/XZS.build/XZS.DependencyMetadataFileList --source-file /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app/Info.plist --archive-ssu-assets
+2026-12-10 11:23:57.847 appintentsnltrainingprocessor[3361:13522] Parsing options for appintentsnltrainingprocessor
+2026-12-10 11:23:57.848 appintentsnltrainingprocessor[3361:13522] Starting AppIntents SSU YAML Generation
+2026-12-10 11:23:57.851 appintentsnltrainingprocessor[3361:13522] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    builtin-RegisterExecutionPolicyException /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app
+
+Validate /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    builtin-validationUtility /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app (in target 'XZS' from project 'XZS')
+    cd /Users/runner/work/xzs-iphone/xzs-iphone
+    /usr/bin/touch -c /Users/runner/work/xzs-iphone/xzs-iphone/build/Build/Products/Release-iphoneos/XZS.app
+
+** BUILD SUCCEEDED **
+
+-rw-r--r--  1 runner  staff   204K Dec 10 11:23 XZS.ipa
